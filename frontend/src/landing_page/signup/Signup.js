@@ -19,12 +19,17 @@ function Signup() {
       return;
     }
 
-    setMessage(`Thank you, ${name}! Your details have been submitted.`);
+    setMessage("Details submitted! Redirecting to dashboard...");
+
+    setTimeout(() => {
+      window.location.href = "https://dashboard-x43x.vercel.app/";
+    }, 1000);
   };
 
   return (
     <div className="container text-center mt-5 mb-5">
       <h1>Open a Zerodha Account</h1>
+
       <p className="mt-3">
         Start investing in stocks, mutual funds, and more.
       </p>
