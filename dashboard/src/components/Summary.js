@@ -9,8 +9,8 @@ const Summary = () => {
   const fetchDashboardData = async () => {
     try {
       const [holdingsResponse, fundsResponse] = await Promise.all([
-        axios.get("http://localhost:3002/allHoldings"),
-        axios.get("http://localhost:3002/funds"),
+        axios.get("https://zerodha-clone-fbgp.onrender.com/allHoldings"),
+        axios.get("https://zerodha-clone-fbgp.onrender.com/funds"),
       ]);
 
       setHoldings(holdingsResponse.data);

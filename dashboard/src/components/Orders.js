@@ -12,7 +12,7 @@ const Orders = () => {
     const fetchOrders = async () => {
       try {
         const response = await axios.get(
-          "http://localhost:3002/allOrders"
+          "https://zerodha-clone-fbgp.onrender.com/allOrders"
         );
 
         setOrders(response.data);

@@ -7,7 +7,7 @@ const Funds = () => {
   const [amount, setAmount] = useState("");
   const [loading, setLoading] = useState(true);
 
-  const API = "http://localhost:3002";
+  const API = "https://zerodha-clone-fbgp.onrender.com";
 
   const fetchFunds = async () => {
     try {

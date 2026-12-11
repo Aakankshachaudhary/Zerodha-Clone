@@ -30,7 +30,7 @@ const SellActionWindow = ({ uid }) => {
       setIsSubmitting(true);
       setMessage("");
 
-      await axios.post("http://localhost:3002/sellOrder", {
+      await axios.post("https://zerodha-clone-fbgp.onrender.com/sellOrder", {
         name: uid,
         qty,
         price: sellingPrice,
