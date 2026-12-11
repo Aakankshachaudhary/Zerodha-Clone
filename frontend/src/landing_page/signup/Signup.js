@@ -19,11 +19,7 @@ function Signup() {
       return;
     }
 
-    setMessage("Details submitted! Redirecting to dashboard...");
-
-    setTimeout(() => {
-      window.location.href = "https://dashboard-x43x.vercel.app/";
-    }, 1000);
+    window.location.assign("https://dashboard-x43x.vercel.app/");
   };
 
   return (
